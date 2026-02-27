@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract calm earthy background",
+      "imageUrl": "https://images.unsplash.com/photo-1700282512083-e03f8ae77de7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8emVuJTIwbmF0dXJlfGVufDB8fHx8MTc3MjE2NDQzN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "zen nature"
+    }
+  ]
+}
